@@ -14,7 +14,7 @@ import NewsDetail from "./pages/news/news_detail";
 import AboutUs from "./pages/static_pages/about_us";
 import ContactUs from "./pages/static_pages/contact_us";
 import Home from "./pages/static_pages/home";
-import HomeAdmin from "./pages/admin-wp/home"
+import HomeAdmin from "./pages/admin-wp/home";
 
 /**
  * @type {RouterType[]}
@@ -27,6 +27,11 @@ const router = [
   },
   {
     name: "About Us",
+    path: "/about-us",
+    component: <AboutUs />,
+  },
+  {
+    name: "Program",
     path: "/about-us",
     component: <AboutUs />,
   },

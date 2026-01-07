@@ -6,48 +6,63 @@ import facebook_logo from "../assets/icons/facebook.png";
 import { email, mic_service } from "../assets/index";
 
 export default function Footer() {
-
   const Address = () => {
     return (
       <div className="grid lg:grid-cols-1 grid-cols-4">
         <div className="space-y-2 col-span-3">
           <div>
-            <img src={logo} alt="Logo" className="w-2/3 lg:w-full" />
+            <img src={logo} alt="Logo" className="w-full md:w-2/3 lg:w-full" />
           </div>
-          <p className="text-xs lg:text-xl text-justify text-[#934930]">
+          <p className="text-xs lg:text-lg text-justify text-[#934930] py-2">
             EST. Jakarta : Jl. Cililitan Besar No.2, RT.13/RW.1, Makasar, Kota
             Jakarta Timur, Daerah Khusus Ibukota Jakarta 13570
           </p>
-        </div>
-        <div className="flex gap-2 md:gap-7 flex-col md:flex-row items-end mt-5">
-          <a
-            href="https://www.instagram.com/cahayaladaranusantara/"
-            target="_blank"
-            className="inline-block rounded-full p-1.5 bg-black"
-          >
-            <img src={instagram_logo} alt="Instagram Link" className="size-4 md:size-7" />
-          </a>
-          <a
-            href="https://www.tiktok.com/@cahayaladaranusantara.id"
-            target="_blank"
-            className="inline-block rounded-full p-1.5 bg-[#888782]"
-          >
-            <img src={tiktok_logo} alt="Tiktok Link" className="size-4 md:size-7" />
-          </a>
-          <a
-            href="https://www.facebook.com/cahayaladaranusantara"
-            target="_blank"
-            className="inline-block rounded-full p-1.5 bg-[#5BAECA]"
-          >
-            <img src={facebook_logo} alt="Facebook Link" className="size-4 md:size-7" />
-          </a>
-          <a
-            href="https://www.youtube.com/@cahayaladaranusantara-y9d"
-            target="_blank"
-            className="inline-block rounded-full p-1.5 bg-[#C54827]"
-          >
-            <img src={youtube_logo} alt="Youtube Link" className="size-4 md:size-7" />
-          </a>
+          <div className="flex gap-2 md:gap-7 items-end mt-5">
+            <a
+              href="https://www.instagram.com/cahayaladaranusantara/"
+              target="_blank"
+              className="inline-block rounded-full p-1.5 bg-black"
+            >
+              <img
+                src={instagram_logo}
+                alt="Instagram Link"
+                className="size-4 md:size-7"
+              />
+            </a>
+            <a
+              href="https://www.tiktok.com/@cahayaladaranusantara.id"
+              target="_blank"
+              className="inline-block rounded-full p-1.5 bg-[#888782]"
+            >
+              <img
+                src={tiktok_logo}
+                alt="Tiktok Link"
+                className="size-4 md:size-7"
+              />
+            </a>
+            <a
+              href="https://www.facebook.com/cahayaladaranusantara"
+              target="_blank"
+              className="inline-block rounded-full p-1.5 bg-[#5BAECA]"
+            >
+              <img
+                src={facebook_logo}
+                alt="Facebook Link"
+                className="size-4 md:size-7"
+              />
+            </a>
+            <a
+              href="https://www.youtube.com/@cahayaladaranusantara-y9d"
+              target="_blank"
+              className="inline-block rounded-full p-1.5 bg-[#C54827]"
+            >
+              <img
+                src={youtube_logo}
+                alt="Youtube Link"
+                className="size-4 md:size-7"
+              />
+            </a>
+          </div>
         </div>
       </div>
     );
@@ -55,8 +70,8 @@ export default function Footer() {
 
   const GetInTouch = () => {
     return (
-      <div className="space-y-7">
-        <h2 className="font-bold mt-7">Get in touch</h2>
+      <div className="space-y-4 md:mt-6">
+        <h2 className="font-bold">Get in touch</h2>
         <a
           href="https://wa.me/6282249765115?text=Hallo%20Admin,%20Cahaya%20Ladara%20Nusantara,%20Saya%20Mau%20Konsultasi.%20Terima%20Kasih"
           className="flex gap-2 items-center transition-colors"
@@ -110,7 +125,7 @@ export default function Footer() {
 
   return (
     <section className="">
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-14 mx-12">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-18 mx-12">
         <Address />
         <GetInTouch />
         <PageLinks />

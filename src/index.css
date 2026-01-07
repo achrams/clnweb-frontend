@@ -1,8 +1,19 @@
-@import "tailwindcss"
-
-/* 
+@import "tailwindcss"; /* 
 PRIMARI COLOR       #373131
 SECONDARY           #F2DB44
 GREY                #888782
 AQUA_GRAY           #F2DAC080
 */
+
+/* FIX react-slick mobile */
+.slick-slide {
+  width: auto !important;
+}
+
+.slick-track {
+  display: flex !important;
+}
+
+.slick-slide > div {
+  width: 100%;
+}

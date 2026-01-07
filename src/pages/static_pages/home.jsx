@@ -15,12 +15,21 @@ import {
   num_1,
   num_2,
   check_red,
+  homebg,
 } from "../../assets/index";
 import HomeCarousel from "../../components/HomeCarousel";
+import EventCarousel from "../../components/EventCarousel";
+
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 export default function Home() {
+  const freeConsul = () => {
+    const link =
+      "https://wa.me/6282249765115?text=Hallo%20Admin,%20Cahaya%20Ladara%20Nusantara,%20Saya%20Mau%20Konsultasi.%20Terima%20Kasih";
+    window.open(link, "_blank", "noopener,noreferrer");
+  };
+
   const card_list = [
     {
       icon: global,
@@ -66,12 +75,12 @@ export default function Home() {
 
   const DescriptionSection = () => {
     return (
-      <section className="px-3 lg:px-6 mt-10 mb-14">
-        <div>
-          <img src={logo} alt="Logo" className="w-1/2 lg:w-1/3" />
+      <section className="px-3 lg:px-6 mb-14 flex justify-center flex-wrap">
+        <div className="w-full lg:w-1/3 py-8">
+          <img src={logo} alt="Logo" />
         </div>
         <div className="flex lg:flex-row flex-col-reverse lg:justify-between gap-10 mx-4 lg:mx-12">
-          <div className="[&>p]:text-justify [&>p]:text-xs lg:[&>p]:text-2xl space-y-4 lg:space-y-8 flex-1 w-full lg:w-1/2 transition-all">
+          <div className="[&>p]:text-justify [&>p]:text-xs lg:[&>p]:text-[1.4rem] space-y-4 lg:space-y-8 flex-1 w-full lg:w-1/2 transition-all">
             <p>
               Cahaya Ladara Nusantara (CLN) merupakan sebuah perkumpulan yang
               didedikasikan untuk memajukan UMKM di seluruh Indonesia dan
@@ -97,7 +106,11 @@ export default function Home() {
             </p>
           </div>
           <div className="flex-1 w-full lg:w-1/2 my-3 lg:my-0">
-            <img src={home_image_1} alt="" />
+            <img
+              src={home_image_1}
+              alt="kolaborasi"
+              className="shadow-[8px_10px_15px_rgba(0,0,0,0.8)] rounded-xl"
+            />
           </div>
         </div>
       </section>
@@ -106,7 +119,7 @@ export default function Home() {
 
   const Card = ({ cardData }) => {
     return (
-      <div className="flex flex-col items-center gap-2 lg:gap-5 shadow-2xl border border-slate-100 p-4 rounded-xl">
+      <div className="flex flex-col items-center gap-2 lg:gap-5 shadow-[8px_10px_15px_rgba(0,0,0,0.4)] border border-slate-100 p-4 rounded-xl">
         <div className="bg-[#DFADAE] p-1 rounded-md">
           <img
             src={cardData.icon}
@@ -114,10 +127,10 @@ export default function Home() {
             className="size-3.75 lg:size-13.25"
           />
         </div>
-        <h3 className=" text-center font-normal text-[7px] lg:text-[28px]">
+        <h3 className=" text-center font-semibold text-[14px] lg:text-[28px]">
           {cardData.title}
         </h3>
-        <p className="text-center font-light text-[7px] lg:text-xl">
+        <p className="text-center font-light text-[12px] lg:text-xl">
           {cardData.desc}
         </p>
       </div>
@@ -126,23 +139,23 @@ export default function Home() {
 
   const ProgramKerjaSection = () => {
     return (
-      <section className="mt-18 mb-14">
+      <section className="mt-10 md:mt-18 mb-14">
         <div className="flex flex-col items-center gap-2 lg:gap-8">
-          <h1 className=" text-sm lg:text-5xl font-normal uppercase">
+          <h1 className=" text-md lg:text-5xl font-bold uppercase">
             Program Kerja
           </h1>
-          <img src={logo} alt="Logo" className="w-35 lg:w-140.25" />
+          {/* <img src={logo} alt="Logo" className="w-35 lg:w-140.25" /> */}
         </div>
-        <div className="relative grid grid-cols-2 gap-2 lg:gap-10 px-3 lg:px-10">
+        <div className="relative grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-10 px-3 lg:px-10 mt-8 md:mt-18">
           {card_list.map((card) => (
             <Card cardData={card} />
           ))}
-          <div className="absolute left-0 right-0 top-0 bottom-0">
+          {/* <div className="absolute left-0 right-0 top-0 bottom-0">
             <div className="flex justify-center flex-col items-center">
               <img src={left_row} alt="Row" className="w-1/4" />
               <img src={left_row} alt="Row" className="w-1/4 rotate-180" />
             </div>
-          </div>
+          </div> */}
         </div>
       </section>
     );
@@ -150,27 +163,26 @@ export default function Home() {
 
   const PartnerSection = () => {
     return (
-      <section className="bg-[#F2DAC080] mb-8 space-y-5">
+      <section className="bg-[#F2DAC080] mb-8 space-y-1 py-1">
         <div className="mb-20 lg:mb-16 py-2">
           <h2 className="capitalize text-base lg:text-3xl text-center mt-8">
             Our Partner
           </h2>
           <HomeCarousel />
         </div>
-        <div className="">
+        {/* <div className="flex items-center">
           <img
             src={banner}
             alt="Banner"
             className="object-cover"
             style={{ height: "inherit", width: "100%" }}
           />
-        </div>
+        </div> */}
       </section>
     );
   };
 
   const SertifikasiSection = () => {
-    
     const FormSertifikat = () => {
       return (
         <form
@@ -376,16 +388,34 @@ export default function Home() {
     <main>
       <section>
         <img
-          src={banner}
+          src={homebg}
           alt=""
-          className="object-cover w-full transition-all"
+          className="object-cover w-full h-screen transition-all"
         />
+        <div className="bg-linear-to-b from-[#000000] via-transparent absolute top-0 w-full h-96 mt-20"></div>
+        <div className="w-full h-screen flex flex-col items-center justify-center text-[#F6EEE0] absolute top-0 z-20 py-8 mt-20">
+          <h2 className="text-2xl text-center font-semibold">
+            Cahaya Ladara Nusantara
+          </h2>
+          <div className="w-3/4 md:w-1/2 text-center mt-4">
+            <h1 className="text-3xl md:text-4xl lg:text-7xl text-center font-bold">
+              Membawa UMKM Indonesia Mendunia
+            </h1>
+          </div>
+          <div className="w-fit mt-8">
+            <button
+              className="py-2 px-4 bg-[#B8521FA6] rounded-md cursor-pointer"
+              onClick={freeConsul}
+            >
+              FREE CONSULTATION
+            </button>
+          </div>
+        </div>
+        <div className="w-full h-screen absolute top-0 bg-black/40 mt-20"></div>
       </section>
       <DescriptionSection />
-      <section className="bg-[#F2DAC0]">
-        <div className="mx-4">
-          <img src={home_image_2} alt="" />
-        </div>
+      <section className="bg-[#F2DAC0] h-[25vh] md:h-[50vh] flex items-center">
+        <EventCarousel />
       </section>
       <ProgramKerjaSection />
       <PartnerSection />

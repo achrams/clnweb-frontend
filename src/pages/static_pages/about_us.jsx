@@ -12,6 +12,11 @@ export default function AboutUs() {
   /** @type {PeopleType[]} */
   const pengawas_list = [
     {
+      image: people.Nannie_Hadi_Tjahjanto,
+      name: "Nannie Hadi Tjahjanto",
+      title: "PENDIRI & PEMBINA",
+    },
+    {
       image: people.Dewi_Motik,
       name: "Dewi Motik",
       title: "PENASEHAT",
@@ -33,7 +38,7 @@ export default function AboutUs() {
     },
     {
       image: people.Popy_Rufaidah,
-      name: "Popy Rufaidah",
+      name: "Poppy Rufaidah",
       title: "PENGAWAS",
     },
     {
@@ -46,19 +51,19 @@ export default function AboutUs() {
   /** @type {PeopleType[]} */
   const pengurus_list = [
     {
-      image: people.Nannie_Hadi_Tjahjanto,
-      name: "Nannie Hadi Tjahjanto",
+      image: people.Triana_Wulandari,
+      name: "Triana Wulandari",
       title: "KETUA UMUM",
     },
     {
       image: people.Anita_Rusdi,
       name: "Anita Rusdi",
-      title: "KETUA HARIAN",
+      title: "WAKIL KETUA UMUM 1",
     },
     {
-      image: people.Triana_Wulandari,
-      name: "Triana Wulandari",
-      title: "SEKERTARIS JENDERAL",
+      image: people.Fajarini_Puntodewi,
+      name: "Fajarini Puntodewi",
+      title: "WAKIL KETUA 2",
     },
     {
       image: people.Riana_Sari,
@@ -94,7 +99,7 @@ export default function AboutUs() {
 
   const RoundedFrame = ({ image, name, title, index }) => {
     const isColspan = Boolean(!isNaN(index) && index == 0);
-    console.log(isColspan, index)
+    console.log(isColspan, index);
     return (
       <div
         className="text-center h-1/2 "
@@ -131,8 +136,18 @@ export default function AboutUs() {
       </section>
       <section className="mx-8 md:mx-20 my-16">
         <div className="grid grid-cols-1 md:grid-cols-4 mb-3">
-          <div>
-            <img src={founder} alt="Founder" className="h-full" />
+          <div className="flex flex-col justify-center items-center">
+            <img
+              src={founder}
+              alt="Founder"
+              className="h-full object-center w-4/5"
+            />
+            <h2 className="font-semibold">Nannie Hadi Tjahyanto</h2>
+            <div className="w-3/4 text-center">
+              <h3 className="font-semibold text-sm">
+                Pendiri & Pembina Cahaya Ladara
+              </h3>
+            </div>
           </div>
           <div className="[&>p]:text-justify space-y-5 md:space-y-10 col-span-3">
             <h2 className="text-xl md:text-[40px] mt-5 md:mt-1 mb-4 md:mb-7">
@@ -287,28 +302,30 @@ export default function AboutUs() {
             {/* <RoundedFrame name="widi wati" title="Pembina" /> */}
           </div>
         </div>
-        <div>
-          <div className="bg-[#934930] h-16 flex justify-center">
-            <div className="bg-white w-3/4 h-full grid place-items-center">
-              <h2 className="text-xl md:text-[36px] text-[#C54827] text-center font-medium">
-                Jajaran pengurus
-              </h2>
+        <div className="py-16">
+          <div className="my-10">
+            <div className="bg-[#934930] h-16 flex justify-center">
+              <div className="bg-white w-3/4 h-full grid place-items-center">
+                <h2 className="text-xl md:text-[36px] text-[#C54827] text-center font-medium">
+                  Jajaran pengurus
+                </h2>
+              </div>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 place-items-center my-10 space-y-16">
-            {pengurus_list.map((pengawas, index) => (
+          <div className="grid grid-cols-2 md:grid-cols-3 place-items-center my-5 md:my-10 space-y-8 md:space-y-16">
+            {pengurus_list.map((pengawas) => (
               <RoundedFrame
                 image={pengawas.image}
                 name={pengawas.name}
                 title={pengawas.title}
-                index={index}
               />
             ))}
+            {/* <RoundedFrame name="widi wati" title="Pembina" /> */}
           </div>
         </div>
       </section>
       <section>
-        <div>
+        <div className="mt-12 md:mt-30">
           <img
             src={people.banner_3}
             alt="banner_3"
