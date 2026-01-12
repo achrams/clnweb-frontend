@@ -76,16 +76,6 @@ export default function AboutUs() {
       title: "KETUA 2",
     },
     {
-      image: people.Fajarini_Puntodewi_2,
-      name: "Fajarini Puntodewi",
-      title: "KETUA 3",
-    },
-    {
-      image: people.Sri_Yeni_Murti,
-      name: "Sri Yeni Murti",
-      title: "SEKERTARIS 1",
-    },
-    {
       image: people.Hanica_R_Dara_Ayu,
       name: "Hanica R. Dara Ayu",
       title: "SEKERTARIS 2",

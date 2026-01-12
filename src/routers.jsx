@@ -15,6 +15,7 @@ import AboutUs from "./pages/static_pages/about_us";
 import ContactUs from "./pages/static_pages/contact_us";
 import Home from "./pages/static_pages/home";
 import HomeAdmin from "./pages/admin-wp/home";
+import PrivacyPolicy from "./pages/static_pages/privacy_policy";
 
 /**
  * @type {RouterType[]}
@@ -56,6 +57,11 @@ const router = [
     name: "Contact Us",
     path: "/contact-us",
     component: <ContactUs />,
+  },
+  {
+    name: "Privacy Policy",
+    path: "/privacy-policy",
+    component: <PrivacyPolicy />,
   },
 ];
 
